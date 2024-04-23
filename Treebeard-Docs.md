@@ -47,7 +47,8 @@ x_grid, y_grid = np.meshgrid(np.arange(xmin, xmax, grid_resolution),
 dem = griddata((x_coords, y_coords), z_coords, (x_grid, y_grid), method='linear')
 
 # Save DEM to a file
-np.save('dem.npy', dem)```
+np.save('dem.npy', dem)
+```
 
 ### Spatial heterogeneity algorithms
 
